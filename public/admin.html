@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a2b">
+  <title>Driver Dashboard | GeoResQ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <a class="brand" href="/">GeoResQ</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">User site</a>
+      <a href="/live-map.html">Public map</a>
+      <a class="active" href="/admin">Driver Dashboard</a>
+      <button class="nav-logout" id="lo" type="button" hidden>Sign out</button>
+    </nav>
+  </header>
+  <main class="page-width admin-main">
+    <div id="app"></div>
+  </main>
+  <footer class="site-footer page-width"><span>GeoResQ <i>·</i> Kaduwela response team</span><a href="/">Return to user site</a></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

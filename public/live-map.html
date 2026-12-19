@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a2b">
+  <title>Live Kaduwela Incident Map | GeoResQ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">GeoResQ</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a class="active" href="/live-map.html">Live Map</a>
+      <a href="/report.html">Report Fire</a>
+      <a class="nav-admin" href="/admin">Driver Dashboard</a>
+    </nav>
+  </header>
+  <main class="page-width inner-page map-page">
+    <section class="page-heading">
+      <span class="eyebrow"><i></i> COMMUNITY INCIDENTS</span>
+      <h1>Live incident map</h1>
+      <p>See reports from the Kaduwela service area only. Reporter contact details are available to authorized staff only.</p>
+    </section>
+    <section class="panel map-panel">
+      <div class="map-toolbar"><div><b>Reported fire incidents</b><small id="map-count">Loading reports…</small></div><span class="map-refresh"><i></i> Refreshes automatically</span></div>
+      <div id="public-map" class="leaflet-map" role="application" aria-label="Map of reported fire incidents"></div>
+      <p id="map-message" class="inline-message" role="status"></p>
+    </section>
+    <div class="map-footnote"><span>ⓘ</span> Map pins show the locations submitted with reports. If you are in danger, call emergency services directly.</div>
+    <a class="button button-primary" href="/report.html">Report a fire <span aria-hidden="true">→</span></a>
+  </main>
+  <footer class="site-footer page-width"><span>GeoResQ <i>·</i> Kaduwela Fire Response</span><a href="/admin">Admin / Driver sign in</a></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/live-map.js"></script>
+</body>
+</html>

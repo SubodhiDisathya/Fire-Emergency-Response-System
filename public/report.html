@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a2b">
+  <title>Report a Kaduwela Fire | GeoResQ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">GeoResQ</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/live-map.html">Live Map</a>
+      <a class="active" href="/report.html">Report Fire</a>
+      <a class="nav-admin" href="/admin">Driver Dashboard</a>
+    </nav>
+  </header>
+  <main class="page-width inner-page report-page">
+    <section class="page-heading centered">
+      <span class="eyebrow"><i></i> HELP RESPONDERS FIND THE INCIDENT</span>
+      <h1>Report a fire emergency</h1>
+      <p>For incidents in Kaduwela only. Share what happened and select a location inside the marked service area.</p>
+    </section>
+    <form class="panel report-card" id="report-form">
+      <div class="form-section-title"><span>01</span><div><b>Your contact details</b><small>So response staff can follow up if needed</small></div></div>
+      <div class="field-grid">
+        <label class="field"><span>Your name <b>*</b></span><input id="nm" name="name" autocomplete="name" maxlength="100" placeholder="Enter your name" required></label>
+        <label class="field"><span>Contact number <b>*</b></span><input id="ph" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="e.g. 077 123 4567" required></label>
+      </div>
+
+      <div class="form-section-title section-spaced"><span>02</span><div><b>Fire incident location</b><small>Use your current location or click inside the Kaduwela service-area outline</small></div></div>
+      <button class="button button-location" id="use-location" type="button"><span>⌖</span> Use my current location</button>
+      <p id="location-status" class="location-status" role="status">Kaduwela service area is outlined on the map. Click inside the outline or use your current location.</p>
+      <div id="report-map" class="leaflet-map report-map" role="application" aria-label="Choose fire incident location on map"></div>
+      <label class="field location-readout"><span>Selected coordinates</span><input id="location-value" value="No location selected" readonly></label>
+
+      <div class="form-section-title section-spaced"><span>03</span><div><b>Incident information</b><small>Add the details responders should know</small></div></div>
+      <div class="field-grid">
+        <label class="field"><span>Emergency type <b>*</b></span><select id="tp" required><option value="">Select incident type</option><option>House / building fire</option><option>Forest / bush fire</option><option>Vehicle fire</option><option>Garbage / other</option></select></label>
+        <div class="nearest-card"><span class="nearest-icon">✦</span><span><small>NEAREST APPROXIMATE RESPONSE POINT</small><b id="nearest-station">Select a location on the map</b></span></div>
+      </div>
+      <label class="field"><span>Incident description</span><textarea id="ds" rows="3" maxlength="500" placeholder="Describe the fire emergency, nearby landmarks, or any immediate risks…"></textarea></label>
+      <button class="button button-primary submit-report" id="sb" type="submit"><span>Submit emergency report</span><span aria-hidden="true">→</span></button>
+      <p id="ms" class="form-message" role="status" aria-live="polite"></p>
+      <p class="form-disclaimer">The outlined area and response point are approximate and must be confirmed locally. This demo does not contact emergency services automatically. In immediate danger, call <a href="tel:110">110</a>.</p>
+    </form>
+  </main>
+  <footer class="site-footer page-width"><span>GeoResQ <i>·</i> Kaduwela Fire Response</span><a href="/admin">Admin / Driver sign in</a></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/user.js"></script>
+</body>
+</html>

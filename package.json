@@ -1,0 +1,7 @@
+{
+  "name": "fire-system",
+  "version": "1.0.0",
+  "description": "Kaduwela fire reporting system with separate user and admin portals",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
